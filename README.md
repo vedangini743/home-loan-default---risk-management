@@ -128,5 +128,3 @@ home-credit-default-risk/
 
 ## 14. Conclusion
 This project demonstrates an end-to-end credit risk pipeline capable of processing **40M+ multi-table financial records** on standard hardware and serving real-time loan risk predictions. By combining domain repayment ratios with historical delinquency aggregations, the **Tuned LightGBM** model significantly improves default detection over a linear baseline while remaining lightweight enough for low-latency API deployment.
-
-Don't reply
